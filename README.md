@@ -1,5 +1,3 @@
-Hier die README mit kranwerk, kran und Links auf die Repos. Einfach reinkopieren:
-
 # Daniel Rosemann
 
 **FISI trainee (2nd year) near Frankfurt · infrastructure, hosting, automation**
