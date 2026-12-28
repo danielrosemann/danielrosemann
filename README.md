@@ -67,5 +67,3 @@ During my Ausbildung I work in a cloud team on OpenStack and Ansible. Everything
 - d5niel.de, portfolio
 - shadowunity.de, game server
 - X: @danielrosemann
-
-Was noch fehlt: der Satz über die Firma die du bauen willst, Hosting und Infrastruktur. Das steht in forum-for-nerds und cooperating-screen, aber nicht in der Profil-README. Wenn du willst baue ich dir eine Zeile unter "Track record" dafür.
